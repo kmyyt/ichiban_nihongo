@@ -139,7 +139,7 @@
         { emoji: '💺', jp: 'ざせき', romaji: 'zaseki', meaning: '좌석' },
         { emoji: '🏢', jp: 'ざんぎょう', romaji: 'zangyou', meaning: '잔업 / 야근' },
         { emoji: '🔊', jp: 'ざつおん', romaji: 'zatsuon', meaning: '잡음 / 소음' },
-        { emoji: '📝', jp: 'ざっくり', romaji: 'zakkuri', meaning: '대략 / 큼직하게' }}
+        { emoji: '📝', jp: 'ざっくり', romaji: 'zakkuri', meaning: '대략 / 큼직하게' }
       ],
       examples: [
         { jp: 'ほんやで ざっしを かいます。', romaji: 'honya de zasshi o kaimasu.', meaning: '서점에서 잡지를 삽니다.' },
@@ -189,7 +189,7 @@
         { emoji: '⏳', jp: 'ずっと', romaji: 'zutto', meaning: '계속 / 쭉' },
         { emoji: '😏', jp: 'ずるい', romaji: 'zurui', meaning: '치사하다 / 교활하다' },
         { emoji: '🍜', jp: 'ずるずる', romaji: 'zuruzuru', meaning: '후루룩 (면 등을 먹는 소리)' },
-        { emoji: '📍', jp: 'ずれる', romaji: 'zureru', meaning: '어긋나다 / 비뚤어지다' }}
+        { emoji: '📍', jp: 'ずれる', romaji: 'zureru', meaning: '어긋나다 / 비뚤어지다' }
       ],
       examples: [
         { jp: 'あたらしい ずぼんを はきます。', romaji: 'atarashii zubon o hakimasu.', meaning: '새 바지를 입습니다.' },
