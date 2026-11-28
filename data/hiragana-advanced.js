@@ -183,23 +183,13 @@
       mnemonic: 'す를 쓰고 오른쪽 위에 탁점(゛)을 붙입니다.',
       words: [
         { emoji: '👖', jp: 'ずぼん', romaji: 'zubon', meaning: '바지' },
-        { emoji: '🤕', jp: 'ずつう', romaji: 'zutsuu', meaning: '두통' },
-        { emoji: '🗺️', jp: 'ず', romaji: 'zu', meaning: '그림 / 도표' },
         { emoji: '📏', jp: 'ずいぶん', romaji: 'zuibun', meaning: '상당히 / 꽤' },
-        { emoji: '⏳', jp: 'ずっと', romaji: 'zutto', meaning: '계속 / 쭉' },
-        { emoji: '😏', jp: 'ずるい', romaji: 'zurui', meaning: '치사하다 / 교활하다' },
-        { emoji: '🍜', jp: 'ずるずる', romaji: 'zuruzuru', meaning: '후루룩 (면 등을 먹는 소리)' },
-        { emoji: '📍', jp: 'ずれる', romaji: 'zureru', meaning: '어긋나다 / 비뚤어지다' }
+        { emoji: '⏳', jp: 'ずっと', romaji: 'zutto', meaning: '계속 / 쭉' }
       ],
       examples: [
         { jp: 'あたらしい ずぼんを はきます。', romaji: 'atarashii zubon o hakimasu.', meaning: '새 바지를 입습니다.' },
-        { jp: 'あさから ずつうが します。', romaji: 'asa kara zutsuu ga shimasu.', meaning: '아침부터 두통이 있습니다.' },
-        { jp: 'こくばんに ずを かきます。', romaji: 'kokuban ni zu o kakimasu.', meaning: '칠판에 그림(도표)을 그립니다.' },
         { jp: 'ずいぶん さむく なりました。', romaji: 'zuibun samuku narimashita.', meaning: '상당히 추워졌습니다.' },
-        { jp: 'きのうから ずっと あめが ふっています。', romaji: 'kinou kara zutto ame ga futte imasu.', meaning: '어제부터 계속 비가 내리고 있습니다.' },
-        { jp: 'じぶんだけ たべるのは ずるいです。', romaji: 'jibun dake taberu no wa zurui desu.', meaning: '자기만 먹는 것은 치사합니다.' },
-        { jp: 'そばを ずるずる たべます。', romaji: 'soba o zuruzuru tabemasu.', meaning: '소바를 후루룩 먹습니다.' },
-        { jp: 'めがねが すこし ずれています。', romaji: 'megane ga sukoshi zurete imasu.', meaning: '안경이 조금 비뚤어져 있습니다.' }
+        { jp: 'きのうから ずっと あめが ふっています。', romaji: 'kinou kara zutto ame ga futte imasu.', meaning: '어제부터 계속 비가 내리고 있습니다.' }
       ]
     },
     {
@@ -270,14 +260,12 @@
       words: [
         { emoji: '🩸', jp: 'はなぢ', romaji: 'hanaji', meaning: '코피' },
         { emoji: '🔍', jp: 'みぢか', romaji: 'mijika', meaning: '가까움 / 신변' },
-        { emoji: '👕', jp: 'ちぢむ', romaji: 'chijimu', meaning: '줄어들다 / 오그라들다' },
-        { emoji: '🌙', jp: 'みかづき', romaji: 'mikazuki', meaning: '초승달 (みか + つき)' }
+        { emoji: '👕', jp: 'ちぢむ', romaji: 'chijimu', meaning: '줄어들다 / 오그라들다' }
       ],
       examples: [
         { jp: 'あつくて はなぢが でました。', romaji: 'atsukute hanaji ga demashita.', meaning: '더워서 코피가 났습니다.' },
         { jp: 'みぢかな ひとに そうだんします。', romaji: 'mijika na hito ni soudan shimasu.', meaning: '가까운 사람에게 상담합니다.' },
-        { jp: 'あらったら せーたーが ちぢみました。', romaji: 'arattara seetaa ga chijimimashita.', meaning: '빨았더니 스웨터가 줄어들었습니다.' },
-        { jp: 'よぞらに きれいな みかづきが でています。', romaji: 'yozora ni kirei na mikazuki ga dete imasu.', meaning: '밤하늘에 예쁜 초승달이 떠 있습니다.' }
+        { jp: 'あらったら せーたーが ちぢみました。', romaji: 'arattara seetaa ga chijimimashita.', meaning: '빨았더니 스웨터가 줄어들었습니다.' }
       ]
     },
     {
@@ -351,7 +339,6 @@
         { emoji: '🚌', jp: 'ばす', romaji: 'basu', meaning: '버스' },
         { emoji: '📍', jp: 'ばしょ', romaji: 'basho', meaning: '장소' },
         { emoji: '🧈', jp: 'ばたー', romaji: 'bataa', meaning: '버터' },
-        { emoji: '🥊', jp: 'ばとる', romaji: 'batoru', meaning: '배틀 / 대결' },
         { emoji: '🏸', jp: 'ばどみんとん', romaji: 'badominton', meaning: '배드민턴' },
         { emoji: '🥁', jp: 'ばんど', romaji: 'bando', meaning: '밴드' },
         { emoji: '🔙', jp: 'ばっく', romaji: 'bakku', meaning: '백 / 가방 / 뒤로' }
@@ -402,8 +389,6 @@
         { emoji: '🎭', jp: 'ぶたい', romaji: 'butai', meaning: '무대' },
         { emoji: '🥗', jp: 'ぶっふぇ', romaji: 'buffe', meaning: '뷔페' },
         { emoji: '🐷', jp: 'ぶたにく', romaji: 'butaniku', meaning: '돼지고기' },
-        { emoji: '💨', jp: 'ぶきみ', romaji: 'bukimi', meaning: '으스스함 / 섬뜩함' },
-        { emoji: '🪵', jp: 'ぶざい', romaji: 'buzai', meaning: '부재 / 목재·자재' },
         { emoji: '🔔', jp: 'ぶざー', romaji: 'buzaa', meaning: '부저' }
       ],
       examples: [
@@ -412,8 +397,6 @@
         { jp: 'おおきな ぶたいで うたいます。', romaji: 'ookina butai de utaimasu.', meaning: '큰 무대에서 노래합니다.' },
         { jp: 'ほてるの ぶっふぇで たべます。', romaji: 'hoteru no buffe de tabemasu.', meaning: '호텔 뷔페에서 먹습니다.' },
         { jp: 'やさいと ぶたにくを いためます。', romaji: 'yasai to butaniku o itamemasu.', meaning: '채소와 돼지고기를 볶습니다.' },
-        { jp: 'よるの もりは すこし ぶきみです。', romaji: 'yoru no mori wa sukoshi bukimi desu.', meaning: '밤의 숲은 조금 으스스합니다.' },
-        { jp: 'あたらしい ぶざいを はこびます。', romaji: 'atarashii buzai o hakobimasu.', meaning: '새 부재를 옮깁니다.' },
         { jp: 'じかんが きたら ぶざーが なります。', romaji: 'jikan ga kitara buzaa ga narimasu.', meaning: '시간이 되면 부저가 울립니다.' }
       ]
     },
@@ -426,20 +409,14 @@
         { emoji: '✏️', jp: 'べんきょう', romaji: 'benkyou', meaning: '공부' },
         { emoji: '🍱', jp: 'べんとう', romaji: 'bentou', meaning: '도시락' },
         { emoji: '🛎️', jp: 'べる', romaji: 'beru', meaning: '벨 / 종' },
-        { emoji: '💵', jp: 'べつ', romaji: 'betsu', meaning: '별도 / 다름' },
-        { emoji: '👅', jp: 'べろ', romaji: 'bero', meaning: '혀 (구어)' },
-        { emoji: '🎙️', jp: 'べんろん', romaji: 'benron', meaning: '변론' },
-        { emoji: '🌈', jp: 'べーる', romaji: 'beeru', meaning: '베일' }
+        { emoji: '💵', jp: 'べつ', romaji: 'betsu', meaning: '별도 / 다름' }
       ],
       examples: [
         { jp: 'あたらしい べっどで ねます。', romaji: 'atarashii beddo de nemasu.', meaning: '새 침대에서 잡니다.' },
         { jp: 'まいにち にほんごを べんきょうします。', romaji: 'mainichi nihongo o benkyou shimasu.', meaning: '매일 일본어를 공부합니다.' },
         { jp: 'あさ べんとうを つくります。', romaji: 'asa bentou o tsukurimasu.', meaning: '아침에 도시락을 만듭니다.' },
         { jp: 'どあの べるを おします。', romaji: 'doa no beru o oshimasu.', meaning: '문 벨을 누릅니다.' },
-        { jp: 'べつの へやに いきます。', romaji: 'betsu no heya ni ikimasu.', meaning: '다른 방으로 갑니다.' },
-        { jp: 'あつい りょうりで べろを やけどしました。', romaji: 'atsui ryouri de bero o yakedo shimashita.', meaning: '뜨거운 요리에 혀를 데었습니다.' },
-        { jp: 'さいばんで べんろんを します。', romaji: 'saiban de benron o shimasu.', meaning: '재판에서 변론을 합니다.' },
-        { jp: 'しろい べーるを つけます。', romaji: 'shiroi beeru o tsukemasu.', meaning: '하얀 베일을 씁니다.' }
+        { jp: 'べつの へやに いきます。', romaji: 'betsu no heya ni ikimasu.', meaning: '다른 방으로 갑니다.' }
       ]
     },
     {
@@ -472,7 +449,6 @@
         { emoji: '🎉', jp: 'ぱーてぃー', romaji: 'paatii', meaning: '파티' },
         { emoji: '🍝', jp: 'ぱすた', romaji: 'pasuta', meaning: '파스타' },
         { emoji: '🧳', jp: 'ぱっく', romaji: 'pakku', meaning: '팩 / 배낭' },
-        { emoji: '🅿️', jp: 'ぱーきんぐ', romaji: 'paakingu', meaning: '주차 / 주차장' },
         { emoji: '🍍', jp: 'ぱいなっぷる', romaji: 'painappuru', meaning: '파인애플' }
       ],
       examples: [
@@ -482,7 +458,6 @@
         { jp: 'どようびに ともだちと ぱーてぃーを します。', romaji: 'doyoubi ni tomodachi to paatii o shimasu.', meaning: '토요일에 친구와 파티를 합니다.' },
         { jp: 'ひるごはんに ぱすたを つくります。', romaji: 'hirugohan ni pasuta o tsukurimasu.', meaning: '점심으로 파스타를 만듭니다.' },
         { jp: 'りょこうに ぱっくを もって いきます。', romaji: 'ryokou ni pakku o motte ikimasu.', meaning: '여행에 배낭을 가지고 갑니다.' },
-        { jp: 'えきの ちかくに ぱーきんぐが あります。', romaji: 'eki no chikaku ni paakingu ga arimasu.', meaning: '역 근처에 주차장이 있습니다.' },
         { jp: 'あまい ぱいなっぷるを たべます。', romaji: 'amai painappuru o tabemasu.', meaning: '달콤한 파인애플을 먹습니다.' }
       ]
     },
