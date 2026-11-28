@@ -371,7 +371,6 @@
         { emoji: '🧈', jp: 'ばたー', romaji: 'bataa', meaning: '버터' },
         { emoji: '🥊', jp: 'ばとる', romaji: 'batoru', meaning: '배틀 / 대결' },
         { emoji: '🏸', jp: 'ばどみんとん', romaji: 'badominton', meaning: '배드민턴' },
-        { emoji: '🎈', jp: 'ばるーん', romaji: 'baruun', meaning: '풍선' },
         { emoji: '🥁', jp: 'ばんど', romaji: 'bando', meaning: '밴드' },
         { emoji: '🔙', jp: 'ばっく', romaji: 'bakku', meaning: '백 / 가방 / 뒤로' }
       ],
@@ -468,22 +467,14 @@
       words: [
         { emoji: '👒', jp: 'ぼうし', romaji: 'boushi', meaning: '모자' },
         { emoji: '📓', jp: 'ぼーるぺん', romaji: 'boorupen', meaning: '볼펜' },
-        { emoji: '⚾', jp: 'ぼーる', romaji: 'booru', meaning: '공 / 볼' },
         { emoji: '🚢', jp: 'ぼーと', romaji: 'booto', meaning: '보트' },
-        { emoji: '🔥', jp: 'ぼんおどり', romaji: 'bon-odori', meaning: '봉오도리 (일본 전통 춤)' },
-        { emoji: '🌳', jp: 'ぼく', romaji: 'boku', meaning: '나 / 남자 (1인칭 대명사)' },
-        { emoji: '🧺', jp: 'ぼっくす', romaji: 'bokkusu', meaning: '박스 / 상자' },
-        { emoji: '🌊', jp: 'ぼうはてい', romaji: 'bouhatei', meaning: '방파제' }
+        { emoji: '🌳', jp: 'ぼく', romaji: 'boku', meaning: '나 / 남자 (1인칭 대명사)' }
       ],
       examples: [
         { jp: 'あかい ぼうしを かぶります。', romaji: 'akai boushi o kaburimasu.', meaning: '빨간 모자를 씁니다.' },
         { jp: 'ぼーるぺんで なまえを かきます。', romaji: 'boorupen de namae o kakimasu.', meaning: '볼펜으로 이름을 씁니다.' },
-        { jp: 'こうえんで ぼーるを なげます。', romaji: 'kouen de booru o nagemasu.', meaning: '공원에서 공을 던집니다.' },
         { jp: 'うみで ぼーとに のります。', romaji: 'umi de booto ni norimasu.', meaning: '바다에서 보트를 탑니다.' },
-        { jp: 'なつまつりで ぼんおどりを おどります。', romaji: 'natsumatsuri de bon-odori o odorimasu.', meaning: '여름 축제에서 봉오도리를 춥니다.' },
-        { jp: 'ぼくは まいあさ こうひいを のみます。', romaji: 'boku wa maiasa kouhii o nomimasu.', meaning: '나는 매일 아침 커피를 마십니다.' },
-        { jp: 'ぼっくすに にもつを いれます。', romaji: 'bokkusu ni nimotsu o iremasu.', meaning: '상자에 짐을 넣습니다.' },
-        { jp: 'ぼうはていの うえを あるきます。', romaji: 'bouhatei no ue o arukimasu.', meaning: '방파제 위를 걷습니다.' }
+        { jp: 'ぼくは まいあさ こうひいを のみます。', romaji: 'boku wa maiasa kouhii o nomimasu.', meaning: '나는 매일 아침 커피를 마십니다.' }
       ]
     },
 
@@ -524,7 +515,6 @@
         { emoji: '🎯', jp: 'ぴったんこ', romaji: 'pittanko', meaning: '딱 맞음 / 꼭 들어맞음' },
         { emoji: '📏', jp: 'ぴったり', romaji: 'pittari', meaning: '딱 맞음 / 정확히' },
         { emoji: '✨', jp: 'ぴかぴか', romaji: 'pikapika', meaning: '반짝반짝 / 새것처럼 빛남' },
-        { emoji: '🕊️', jp: 'ぴーす', romaji: 'piisu', meaning: '피스 / 평화 / 브이(V)' },
         { emoji: '💉', jp: 'ぴゅあ', romaji: 'pyua', meaning: '순수함 / 퓨어' }
       ],
       examples: [
@@ -534,7 +524,6 @@
         { jp: 'こたえが ぴったんこ あいました。', romaji: 'kotae ga pittanko aimashita.', meaning: '정답이 딱 맞았습니다.' },
         { jp: 'この くつは わたしに ぴったりです。', romaji: 'kono kutsu wa watashi ni pittari desu.', meaning: '이 신발은 저에게 딱 맞습니다.' },
         { jp: 'あたらしい くるまが ぴかぴか ひかります。', romaji: 'atarashii kuruma ga pikapika hikarimasu.', meaning: '새 차가 반짝반짝 빛납니다.' },
-        { jp: 'しゃしんを とるとき ぴーすを します。', romaji: 'shashin o toru toki piisu o shimasu.', meaning: '사진을 찍을 때 브이(피스)를 합니다.' },
         { jp: 'ぴゅあな きもちを たいせつに します。', romaji: 'pyua na kimochi o taisetsu ni shimasu.', meaning: '순수한 마음을 소중히 합니다.' }
       ]
     },
@@ -586,23 +575,13 @@
       mnemonic: 'ほ를 쓴 뒤 오른쪽 위에 동그라미(゜)를 그립니다.',
       words: [
         { emoji: '📮', jp: 'ぽすと', romaji: 'posuto', meaning: '우체통 / 포스트' },
-        { emoji: '🏐', jp: 'ぽーる', romaji: 'pooru', meaning: '폴 / 기둥 / 막대' },
         { emoji: '🍗', jp: 'ぽてと', romaji: 'poteto', meaning: '감자 / 감자튀김' },
-        { emoji: '🎬', jp: 'ぽすたー', romaji: 'posutaa', meaning: '포스터' },
-        { emoji: '💼', jp: 'ぽーち', romaji: 'poochi', meaning: '파우치 / 작은 주머니' },
-        { emoji: '🥤', jp: 'ぽっと', romaji: 'potto', meaning: '포트 / 주전자·보온병' },
-        { emoji: '🐻', jp: 'ぽちゃぽちゃ', romaji: 'pochapocha', meaning: '통통함 / 포동포동함' },
-        { emoji: '🌬️', jp: 'ぽかぽか', romaji: 'pokapoka', meaning: '따뜻하고 포근함' }
+        { emoji: '🎬', jp: 'ぽすたー', romaji: 'posutaa', meaning: '포스터' }}
       ],
       examples: [
         { jp: 'てがみを ぽすとに いれます。', romaji: 'tegami o posuto ni iremasu.', meaning: '편지를 우체통에 넣습니다.' },
-        { jp: 'こうえんの ぽーるの ちかくに たちます。', romaji: 'kouen no pooru no chikaku ni tachimasu.', meaning: '공원 기둥 근처에 섭니다.' },
         { jp: 'おやつに あつい ぽてとを たべます。', romaji: 'oyatsu ni atsui poteto o tabemasu.', meaning: '간식으로 뜨거운 감자(튀김)를 먹습니다.' },
-        { jp: 'へやの かべに ぽすたーを はります。', romaji: 'heya no kabe ni posutaa o harimasu.', meaning: '방 벽에 포스터를 붙입니다.' },
-        { jp: 'ぽーちに かぎを いれます。', romaji: 'poochi ni kagi o iremasu.', meaning: '파우치에 열쇠를 넣습니다.' },
-        { jp: 'ぽっとから おちゃを つぎます。', romaji: 'potto kara ocha o tsugimasu.', meaning: '포트에서 차를 따릅니다.' },
-        { jp: 'ねこが ぽちゃぽちゃして かわいいです。', romaji: 'neko ga pochapocha shite kawaii desu.', meaning: '고양이가 포동포동해서 귀엽습니다.' },
-        { jp: 'はるの ひざしで ぽかぽかします。', romaji: 'haru no hizashi de pokapoka shimasu.', meaning: '봄 햇살에 따뜻하고 포근합니다.' }
+        { jp: 'へやの かべに ぽすたーを はります。', romaji: 'heya no kabe ni posutaa o harimasu.', meaning: '방 벽에 포스터를 붙입니다.' }
       ]
     },
 
