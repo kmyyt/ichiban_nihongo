@@ -931,7 +931,7 @@
       pronTip: 'み + 작은 ゅ를 합쳐 "뮤"라고 발음합니다.',
       mnemonic: 'み 뒤에 작은 ゅ를 붙여 씁니다.',
       words: [
-        { emoji: '🎵', jp: 'みゅーじっく', romaji: 'myuujikku', meaning: '뮤직 / 음악' }
+        { emoji: '🎵', jp: 'みゅーじっく', romaji: 'myuujikku', meaning: '뮤직 / 음악' },
         { emoji: '📻', jp: 'みゅーと', romaji: 'myuuto', meaning: '뮤트 / 음소거' },
         { emoji: '🎶', jp: 'みゅーじかる', romaji: 'myuujikaru', meaning: '뮤지컬' }
       ],
