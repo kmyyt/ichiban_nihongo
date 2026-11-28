@@ -1388,7 +1388,6 @@
         { emoji: '🏢', jp: 'ろうか', romaji: 'rouka', meaning: '복도' },
         { emoji: '🤖', jp: 'ろぼっと', romaji: 'robotto', meaning: '로봇' },
         { emoji: '🚀', jp: 'ろけっと', romaji: 'roketto', meaning: '로켓' },
-        { emoji: '6️⃣, jp: 'ろく', romaji: 'roku', meaning: '육 / '6' },
         { emoji: '👴', jp: 'ろうじん', romaji: 'roujin', meaning: '노인' },
         { emoji: '🔓', jp: 'ろっく', romaji: 'rokku', meaning: '잠금 / 록' },
         { emoji: '🔤', jp: 'ろーまじ', romaji: 'roomaji', meaning: '로마자' }
