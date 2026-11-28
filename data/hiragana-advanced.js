@@ -571,21 +571,13 @@
         { emoji: '🖊️', jp: 'ぺん', romaji: 'pen', meaning: '펜' },
         { emoji: '🐧', jp: 'ぺんぎん', romaji: 'pengin', meaning: '펭귄' },
         { emoji: '📄', jp: 'ぺーじ', romaji: 'peeji', meaning: '페이지 / 쪽' },
-        { emoji: '🖌️', jp: 'ぺんき', romaji: 'penki', meaning: '페인트' },
-        { emoji: '💵', jp: 'ぺそ', romaji: 'peso', meaning: '페소 (통화 단위)' },
-        { emoji: '🐾', jp: 'ぺたぺた', romaji: 'petapeta', meaning: '찰싹찰싹 / 쩍쩍 붙는 모양' },
-        { emoji: '🍃', jp: 'ぺらぺら', romaji: 'perapera', meaning: '유창함 / 얇고 가벼운 모양' },
-        { emoji: '😋', jp: 'ぺろり', romaji: 'perori', meaning: '싹 다 먹음 / 핥는 모양' }
+        { emoji: '🍃', jp: 'ぺらぺら', romaji: 'perapera', meaning: '유창함 / 얇고 가벼운 모양' }
       ],
       examples: [
         { jp: 'ぺんで のーとに かきます。', romaji: 'pen de nooto ni kakimasu.', meaning: '펜으로 노트에 씁니다.' },
         { jp: 'すいぞくかんで ぺんぎんを みます。', romaji: 'suizokukan de pengin o mimasu.', meaning: '수족관에서 펭귄을 봅니다.' },
         { jp: 'ほんの じゅうぺーじを ひらきます。', romaji: 'hon no juu peeji o hirakimasu.', meaning: '책 10페이지를 폅니다.' },
-        { jp: 'かべに しろい ぺんきを ぬります。', romaji: 'kabe ni shiroi penki o nurimasu.', meaning: '벽에 하얀 페인트를 칠합니다.' },
-        { jp: 'いっぺそは いくらですか。', romaji: 'ippeso wa ikura desu ka.', meaning: '1페소는 얼마입니까?' },
-        { jp: 'てに しーるが ぺたぺた くっつきます。', romaji: 'te ni shiiru ga petapeta kuttsukimasu.', meaning: '손에 스티커가 찰싹 달라붙습니다.' },
-        { jp: 'かのじょは にほんごを ぺらぺらはなします。', romaji: 'kanojo wa nihongo o perapera hanashimasu.', meaning: '그녀는 일본어를 유창하게 말합니다.' },
-        { jp: 'けーきを ぺろりと たべました。', romaji: 'keeki o perori to tabemashita.', meaning: '케이크를 싹 다 먹었습니다.' }
+        { jp: 'かのじょは にほんごを ぺらぺらはなします。', romaji: 'kanojo wa nihongo o perapera hanashimasu.', meaning: '그녀는 일본어를 유창하게 말합니다.' }
       ]
     },
     {
