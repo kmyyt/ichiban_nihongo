@@ -494,19 +494,15 @@
         { emoji: '🎹', jp: 'ぴあの', romaji: 'piano', meaning: '피아노' },
         { emoji: '🍕', jp: 'ぴざ', romaji: 'piza', meaning: '피자' },
         { emoji: '🐷', jp: 'ぴんく', romaji: 'pinku', meaning: '핑크색 / 분홍색' },
-        { emoji: '🎯', jp: 'ぴったんこ', romaji: 'pittanko', meaning: '딱 맞음 / 꼭 들어맞음' },
         { emoji: '📏', jp: 'ぴったり', romaji: 'pittari', meaning: '딱 맞음 / 정확히' },
-        { emoji: '✨', jp: 'ぴかぴか', romaji: 'pikapika', meaning: '반짝반짝 / 새것처럼 빛남' },
-        { emoji: '💉', jp: 'ぴゅあ', romaji: 'pyua', meaning: '순수함 / 퓨어' }
+        { emoji: '✨', jp: 'ぴかぴか', romaji: 'pikapika', meaning: '반짝반짝 / 새것처럼 빛남' }
       ],
       examples: [
         { jp: 'まいにち ぴあのを れんしゅうします。', romaji: 'mainichi piano o renshuu shimasu.', meaning: '매일 피아노를 연습합니다.' },
         { jp: 'よるごはんに ぴざを たべます。', romaji: 'yorugohan ni piza o tabemasu.', meaning: '저녁 식사로 피자를 먹습니다.' },
         { jp: 'ぴんくの ふくを きます。', romaji: 'pinku no fuku o kimasu.', meaning: '핑크색 옷을 입습니다.' },
-        { jp: 'こたえが ぴったんこ あいました。', romaji: 'kotae ga pittanko aimashita.', meaning: '정답이 딱 맞았습니다.' },
         { jp: 'この くつは わたしに ぴったりです。', romaji: 'kono kutsu wa watashi ni pittari desu.', meaning: '이 신발은 저에게 딱 맞습니다.' },
-        { jp: 'あたらしい くるまが ぴかぴか ひかります。', romaji: 'atarashii kuruma ga pikapika hikarimasu.', meaning: '새 차가 반짝반짝 빛납니다.' },
-        { jp: 'ぴゅあな きもちを たいせつに します。', romaji: 'pyua na kimochi o taisetsu ni shimasu.', meaning: '순수한 마음을 소중히 합니다.' }
+        { jp: 'あたらしい くるまが ぴかぴか ひかります。', romaji: 'atarashii kuruma ga pikapika hikarimasu.', meaning: '새 차가 반짝반짝 빛납니다.' }
       ]
     },
     {
