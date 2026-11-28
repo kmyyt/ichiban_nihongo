@@ -548,7 +548,7 @@
       words: [
         { emoji: '📮', jp: 'ぽすと', romaji: 'posuto', meaning: '우체통 / 포스트' },
         { emoji: '🍗', jp: 'ぽてと', romaji: 'poteto', meaning: '감자 / 감자튀김' },
-        { emoji: '🎬', jp: 'ぽすたー', romaji: 'posutaa', meaning: '포스터' }}
+        { emoji: '🎬', jp: 'ぽすたー', romaji: 'posutaa', meaning: '포스터' }
       ],
       examples: [
         { jp: 'てがみを ぽすとに いれます。', romaji: 'tegami o posuto ni iremasu.', meaning: '편지를 우체통에 넣습니다.' },
