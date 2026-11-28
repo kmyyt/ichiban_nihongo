@@ -286,15 +286,11 @@
       mnemonic: 'つ를 쓴 뒤 탁점(゛)을 붙이며, つづく·みかづき 등에 쓰입니다.',
       words: [
         { emoji: '➡️', jp: 'つづく', romaji: 'tsuzuku', meaning: '계속되다 / 이어지다' },
-        { emoji: '📅', jp: 'ひづけ', romaji: 'hizuke', meaning: '날짜 (ひ + つけ)' },
-        { emoji: '💡', jp: 'きづく', romaji: 'kizuku', meaning: '알아차리다 / 깨닫다 (き + つく)' },
-        { emoji: '🔨', jp: 'かなづち', romaji: 'kanazuchi', meaning: '망치 (かな + つち)' }
+        { emoji: '💡', jp: 'きづく', romaji: 'kizuku', meaning: '알아차리다 / 깨닫다 (き + つく)' }
       ],
       examples: [
         { jp: 'あしたも はれが つづきます。', romaji: 'ashita mo hare ga tsuzukimasu.', meaning: '내일도 맑은 날씨가 계속됩니다.' },
-        { jp: 'かみにかいた ひづけを かくにんします。', romaji: 'kami ni kaita hizuke o kakunin shimasu.', meaning: '종이에 쓴 날짜를 확인합니다.' },
-        { jp: 'まちがいに すぐ きづきました。', romaji: 'machigai ni sugu kizukimashita.', meaning: '실수를 금방 알아차렸습니다.' },
-        { jp: 'かなづちで くぎを うちます。', romaji: 'kanazuchi de kugi o uchimasu.', meaning: '망치로 못을 박습니다.' }
+        { jp: 'まちがいに すぐ きづきました。', romaji: 'machigai ni sugu kizukimashita.', meaning: '실수를 금방 알아차렸습니다.' }
       ]
     },
     {
@@ -520,22 +516,12 @@
       words: [
         { emoji: '🏊', jp: 'ぷーる', romaji: 'puuru', meaning: '수영장 / 풀' },
         { emoji: '🍮', jp: 'ぷりん', romaji: 'purin', meaning: '푸딩' },
-        { emoji: '🎁', jp: 'ぷれぜんと', romaji: 'purezento', meaning: '선물' },
-        { emoji: '🖨️', jp: 'ぷりんたー', romaji: 'purintaa', meaning: '프린터' },
-        { emoji: '🪐', jp: 'ぷるーと', romaji: 'puruuto', meaning: '명왕성' },
-        { emoji: '🎈', jp: 'ぷくぷく', romaji: 'pukupuku', meaning: '통통함 / 부글부글' },
-        { emoji: '🅿️', jp: 'ぷらす', romaji: 'purasu', meaning: '플러스 / 더하기' },
-        { emoji: '🥤', jp: 'ぷらすちっく', romaji: 'purasuchikku', meaning: '플라스틱' }
+        { emoji: '🎁', jp: 'ぷれぜんと', romaji: 'purezento', meaning: '선물' }
       ],
       examples: [
         { jp: 'なつやすみに ぷーるで およぎます。', romaji: 'natsuyasumi ni puuru de oyogimasu.', meaning: '여름방학에 수영장에서 수영합니다.' },
         { jp: 'おやつに あまい ぷりんを たべます。', romaji: 'oyatsu ni amai purin o tabemasu.', meaning: '간식으로 달콤한 푸딩을 먹습니다.' },
-        { jp: 'たんじょうびに ぷれぜんとを もらいます。', romaji: 'tanjoubi ni purezento o moraimasu.', meaning: '생일에 선물을 받습니다.' },
-        { jp: 'ぱそこんで ぷりんたーを つかいます。', romaji: 'pasokon de purintaa o tsukaimasu.', meaning: '컴퓨터로 프린터를 사용합니다.' },
-        { jp: 'てんもんがくで ぷるーとについて まなびます。', romaji: 'tenmongaku de puruuto ni tsuite manabimasu.', meaning: '천문학에서 명왕성에 대해 배웁니다.' },
-        { jp: 'あかちゃんの ほっぺが ぷくぷくしています。', romaji: 'akachan no hoppe ga pukupuku shite imasu.', meaning: '아기 볼이 통통합니다.' },
-        { jp: 'ごに にを ぷらすします。', romaji: 'go ni ni o purasu shimasu.', meaning: '5에 2를 더합니다.' },
-        { jp: 'ぷらすちっくの こっぷを あらいます。', romaji: 'purasuchikku no koppu o araimasu.', meaning: '플라스틱 컵을 씻습니다.' }
+        { jp: 'たんじょうびに ぷれぜんとを もらいます。', romaji: 'tanjoubi ni purezento o moraimasu.', meaning: '생일에 선물을 받습니다.' }
       ]
     },
     {
@@ -707,7 +693,6 @@
       mnemonic: 'ち 뒤에 작은 ゃ를 붙여 씁니다.',
       words: [
         { emoji: '🍵', jp: 'おちゃ', romaji: 'ocha', meaning: '차 (녹차·우롱차 등)' },
-        { emoji: '🌂', jp: 'かさにちゃ', romaji: 'kasa ni cha', meaning: '우산 차 (비 오는 날 차)' },
         { emoji: '🧸', jp: 'おもちゃ', romaji: 'omocha', meaning: '장난감' },
         { emoji: '🚴', jp: 'じてんしゃ', romaji: 'jitensha', meaning: '자전거' },
         { emoji: '🍰', jp: 'こうちゃ', romaji: 'koucha', meaning: '홍차' },
@@ -717,7 +702,6 @@
       ],
       examples: [
         { jp: 'あたたかい おちゃを のみます。', romaji: 'atatakai ocha o nomimasu.', meaning: '따뜻한 차를 마십니다.' },
-        { jp: 'あめの ひに かさにちゃを します。', romaji: 'ame no hi ni kasa ni cha o shimasu.', meaning: '비 오는 날에 우산 차를 합니다.' },
         { jp: 'こどもが おもちゃで あそびます。', romaji: 'kodomo ga omocha de asobimasu.', meaning: '아이가 장난감으로 놉니다.' },
         { jp: 'じてんしゃで こうえんに いきます。', romaji: 'jitensha de kouen ni ikimasu.', meaning: '자전거로 공원에 갑니다.' },
         { jp: 'おやつに こうちゃを のみます。', romaji: 'oyatsu ni koucha o nomimasu.', meaning: '간식으로 홍차를 마십니다.' },
