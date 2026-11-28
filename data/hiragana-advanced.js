@@ -232,24 +232,10 @@
       pronTip: 'そ(소)에 탁점(゛)을 붙여 "조"로 발음합니다.',
       mnemonic: 'そ를 쓴 뒤 오른쪽 위에 탁점(゛)을 붙입니다.',
       words: [
-        { emoji: '🐘', jp: 'ぞう', romaji: 'zou', meaning: '코끼리' },
-        { emoji: '👡', jp: 'ぞうり', romaji: 'zouri', meaning: '조리 (일본 전통 짚신/샌들)' },
-        { emoji: '🍲', jp: 'ぞうすい', romaji: 'zousui', meaning: '죽 / 잡탕죽' },
-        { emoji: '🥶', jp: 'ぞくぞく', romaji: 'zokuzoku', meaning: '오싹오싹 / 속속 (연달아)' },
-        { emoji: '➕', jp: 'ぞうか', romaji: 'zouka', meaning: '증가' },
-        { emoji: '🧱', jp: 'ぞうせん', romaji: 'zousen', meaning: '조선 (배를 만듦)' },
-        { emoji: '🖼️', jp: 'ぞう', romaji: 'zou', meaning: '상 / 동상' },
-        { emoji: '続', jp: 'ぞくへん', romaji: 'zokuhen', meaning: '속편' }
+        { emoji: '🐘', jp: 'ぞう', romaji: 'zou', meaning: '코끼리' }
       ],
       examples: [
-        { jp: 'どうぶつえんで ぞうを みます。', romaji: 'doubutsuen de zou o mimasu.', meaning: '동물원에서 코끼리를 봅니다.' },
-        { jp: 'ぞうりを はいて あるきます。', romaji: 'zouri o haite arukimasu.', meaning: '조리를 신고 걷습니다.' },
-        { jp: 'あたたかい ぞうすいを たべます。', romaji: 'atatakai zousui o tabemasu.', meaning: '따뜻한 죽을 먹습니다.' },
-        { jp: 'さむくて ぞくぞく します。', romaji: 'samukute zokuzoku shimasu.', meaning: '추워서 오싹오싹합니다.' },
-        { jp: 'りょきゃくが ぞうか しています。', romaji: 'ryokyaku ga zouka shite imasu.', meaning: '여행객이 증가하고 있습니다.' },
-        { jp: 'この まちは ぞうせんで ゆうめいです。', romaji: 'kono machi wa zousen de yuumei desu.', meaning: '이 도시는 조선업으로 유명합니다.' },
-        { jp: 'こうえんに おおきな ぞうが あります。', romaji: 'kouen ni ookina zou ga arimasu.', meaning: '공원에 큰 동상이 있습니다.' },
-        { jp: 'らいねん えいがの ぞくへんが こうかいされます。', romaji: 'rainen eiga no zokuhen ga koukai saremasu.', meaning: '내년에 영화 속편이 개봉됩니다.' }
+        { jp: 'どうぶつえんで ぞうを みます。', romaji: 'doubutsuen de zou o mimasu.', meaning: '동물원에서 코끼리를 봅니다.' }
       ]
     },
     {
@@ -863,24 +849,12 @@
       pronTip: 'ひ + 작은 ょ를 합쳐 "효"라고 발음합니다.',
       mnemonic: 'ひ 뒤에 작은 ょ를 붙여 씁니다.',
       words: [
-        { emoji: '📊', jp: 'ひょう', romaji: 'hyou', meaning: '표 / 우박' },
-        { emoji: '🐆', jp: 'ひょう', romaji: 'hyou', meaning: '표범' },
-        { emoji: '🧊', jp: 'ひょうが', romaji: 'hyouga', meaning: '빙하' },
         { emoji: '📝', jp: 'ひょうか', romaji: 'hyouka', meaning: '평가' },
-        { emoji: '🎭', jp: 'ひょうげん', romaji: 'hyougen', meaning: '표현' },
-        { emoji: '😊', jp: 'ひょうじょう', romaji: 'hyoujou', meaning: '표정' },
-        { emoji: '🏷️', jp: 'ひょうじ', romaji: 'hyouji', meaning: '표시' },
-        { emoji: '🗺️', jp: 'ひょうちず', romaji: 'hyouchizu', meaning: '표지 / 표지 지도' }
+        { emoji: '🎭', jp: 'ひょうげん', romaji: 'hyougen', meaning: '표현' }
       ],
       examples: [
-        { jp: 'ぐらふの ひょうを みます。', romaji: 'gurafu no hyou o mimasu.', meaning: '그래프의 표를 봅니다.' },
-        { jp: 'どうぶつえんで ひょうを みます。', romaji: 'doubutsuen de hyou o mimasu.', meaning: '동물원에서 표범을 봅니다.' },
-        { jp: 'さむい ところに ひょうがが あります。', romaji: 'samui tokoro ni hyouga ga arimasu.', meaning: '추운 곳에 빙하가 있습니다.' },
         { jp: 'さくひんを ひょうかします。', romaji: 'sakuhin o hyouka shimasu.', meaning: '작품을 평가합니다.' },
-        { jp: 'きもちを ことばで ひょうげんします。', romaji: 'kimochi o kotoba de hyougen shimasu.', meaning: '기분을 말로 표현합니다.' },
-        { jp: 'あかるい ひょうじょうで はなします。', romaji: 'akarui hyoujou de hanashimasu.', meaning: '밝은 표정으로 이야기합니다.' },
-        { jp: 'がめんに もじが ひょうじされます。', romaji: 'gamen ni moji ga hyouji saremasu.', meaning: '화면에 글자가 표시됩니다.' },
-        { jp: 'ほんの ひょうちずを みます。', romaji: 'hon no hyouchizu o mimasu.', meaning: '책의 표지 지도를 봅니다.' }
+        { jp: 'きもちを ことばで ひょうげんします。', romaji: 'kimochi o kotoba de hyougen shimasu.', meaning: '기분을 말로 표현합니다.' }
       ]
     },
     {
